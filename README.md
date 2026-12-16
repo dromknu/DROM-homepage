@@ -1,7 +1,7 @@
 # DROM Lab 홈페이지 (drom.knu.ac.kr)
 
 경북대학교 스마트생물산업기계공학과 **노외기계설계 및 신뢰성평가 연구실(DROM Lab)** 홈페이지.
-정적 HTML/CSS로 제작되어 GitHub Pages로 그대로 배포됩니다. (버전 02 · 2026-07-23)
+정적 HTML/CSS로 제작되어 GitHub Pages로 그대로 배포됩니다. (버전 03 · 2026-12-16)
 
 ## 페이지 구성
 | 파일 | 내용 |
@@ -13,7 +13,7 @@
 | `ko_6_alumni.html` | 졸업생 소개 (한국어) |
 | `ko_3_lab.html` | 연구실 소개 (한국어) |
 | `ko_4_research.html` | 연구 분야 (한국어) |
-| `ko_7_publications.html` | 출판 (한국어) — 저널(Google Scholar) + 대표 논문 |
+| `ko_7_publications.html` | 출판 (한국어) — 저널(Google Scholar) + 최근 논문 + 대표 논문 |
 | `ko_8_news.html` | 공지사항 (한국어) — 정적 목록 (읽기 전용) |
 | `en_1_main.html` | 메인 (English) |
 | `en_2_professor.html` | Professor (English) |
@@ -23,7 +23,7 @@
 | `en_4_research.html` | Research (English) |
 | `en_7_publications.html` | Publications (English) |
 | `en_8_news.html` | Notices (English) |
-| `images/` | 교수·학생·졸업생 사진 (professor.jpg, student_*.jpg, grad_*.jpg) |
+| `images/` | 교수·학생·졸업생 사진 (professor.jpg, student_*.jpg, grad_*.jpg) · 상장 (award_*.jpg) · 워크샵 (workshop_*.jpg) |
 | `drom_logo.svg` | 로고 |
 | `CNAME` | 커스텀 도메인 설정 (drom.knu.ac.kr) |
 | `404.html` | 없는 페이지 안내 |
