@@ -23,7 +23,7 @@
 | `en_4_research.html` | Research (English) |
 | `en_7_publications.html` | Publications (English) |
 | `en_8_news.html` | Notices (English) |
-| `images/` | 교수·학생·졸업생 사진 (professor.jpg, student_*.jpg, grad_*.jpg) · 상장 (award_*.jpg) · 워크샵 (workshop_*.jpg) |
+| `images/` | 교수·학생·졸업생 사진 (professor.jpg, student_*.jpg, grad_*.jpg) · 상장 (award_*.jpg) · 워크샵 (workshop_*.jpg) · 앱 첫 화면 (app_*.jpg — 흐리게 처리한 것만) |
 | `drom_logo.svg` | 로고 |
 | `CNAME` | 커스텀 도메인 설정 (drom.knu.ac.kr) |
 | `404.html` | 없는 페이지 안내 |

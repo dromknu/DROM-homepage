@@ -118,10 +118,18 @@
       .dl-profile{grid-template-columns:1fr;}.dl-photo{min-height:230px;max-width:230px;margin:0 auto;width:100%;}
       .dl-two{grid-template-columns:1fr;}.dl-int{grid-template-columns:1fr;}.dl-books{grid-template-columns:1fr;}
       .dl-cta{grid-template-columns:1fr;}.dl-cbtns{justify-content:flex-start;}.dl-sechead .enl{display:none;}}
+    /* 문의 */
+    .dl-contact{margin-top:44px;background:linear-gradient(120deg,var(--blue),var(--navy));color:#fff;border-radius:18px;padding:14px 36px;}
+    .dl-contact .ln{display:grid;grid-template-columns:1fr auto;gap:12px 24px;align-items:center;padding:20px 0;}
+    .dl-contact .ln + .ln{border-top:1px solid rgba(255,255,255,.28);}
+    .dl-contact h3{font-size:20px;font-weight:800;color:#fff;}
+    .dl-contact p{margin-top:4px;font-size:15px;color:#e3ebf4;}
+    .dl-contact a{background:#fff;color:var(--navy);font-weight:800;font-size:16px;padding:12px 22px;border-radius:11px;min-width:232px;text-align:center;}
+    @media (max-width:840px){.dl-contact{padding:8px 24px;}.dl-contact .ln{grid-template-columns:1fr;}}
   </style>
 
   <div class="dl-top">
-    <img class="dl-logo" src="drom_logo.svg" alt="DROM Lab · 노외기계설계 및 신뢰성평가 연구실">
+    <a href="index.html"><img class="dl-logo" src="drom_logo.svg" alt="DROM Lab · 노외기계설계 및 신뢰성평가 연구실"></a>
     <div class="dl-lang"><a class="on" href="#">KO</a><a href="en_2_professor.html"><!-- 편집 -->EN</a></div>
   </div>
 
@@ -279,12 +287,9 @@
   </div>
 
   <!-- CTA -->
-  <div class="dl-cta">
-    <div><h3>연락 · 상담 문의</h3><p>경북대 농업생명과학대학 4호관 704호 · Tel 053-950-5793 · Fax 053-950-6780</p></div>
-    <div class="dl-cbtns">
-      <a class="dl-btn" href="mailto:sbs80@knu.ac.kr">sbs80@knu.ac.kr</a>
-      <a class="dl-btn ghost" href="https://scholar.google.com/citations?hl=ko&amp;user=UO2s2TwAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
-    </div>
+  <div class="dl-contact">
+    <div class="ln"><div><h3>대학원생 문의 및 공동연구 문의</h3><p>경북대 농업생명과학대학 4호관 704호 · Tel 053-950-5793 · Fax 053-950-6780</p></div><a href="mailto:sbs80@knu.ac.kr">sbs80@knu.ac.kr</a></div>
+    <div class="ln"><div><h3>비즈니스 문의</h3><p>㈜EVER</p></div><a href="mailto:sbs80@co-ever.com">sbs80@co-ever.com</a></div>
   </div>
 </section>
 <!-- 편집 가이드: 교수 사진은 .dl-photo 내부를 <img>로 교체 · 학력 세부/이메일은 편집 · 색상은 .dl-root 상단 변수로 일괄 변경 -->

@@ -115,10 +115,18 @@
       .dl-profile{grid-template-columns:1fr;}.dl-photo{min-height:230px;max-width:230px;margin:0 auto;width:100%;}
       .dl-two{grid-template-columns:1fr;}.dl-int{grid-template-columns:1fr;}.dl-books{grid-template-columns:1fr;}
       .dl-cta{grid-template-columns:1fr;}.dl-cbtns{justify-content:flex-start;}}
+    /* 문의 */
+    .dl-contact{margin-top:44px;background:linear-gradient(120deg,var(--blue),var(--navy));color:#fff;border-radius:18px;padding:14px 36px;}
+    .dl-contact .ln{display:grid;grid-template-columns:1fr auto;gap:12px 24px;align-items:center;padding:20px 0;}
+    .dl-contact .ln + .ln{border-top:1px solid rgba(255,255,255,.28);}
+    .dl-contact h3{font-size:20px;font-weight:800;color:#fff;}
+    .dl-contact p{margin-top:4px;font-size:15px;color:#e3ebf4;}
+    .dl-contact a{background:#fff;color:var(--navy);font-weight:800;font-size:16px;padding:12px 22px;border-radius:11px;min-width:232px;text-align:center;}
+    @media (max-width:840px){.dl-contact{padding:8px 24px;}.dl-contact .ln{grid-template-columns:1fr;}}
   </style>
 
   <div class="dl-top">
-    <img class="dl-logo" src="drom_logo.svg" alt="DROM Lab · Design and Reliability of Off-road Machinery Laboratory">
+    <a href="en_1_main.html"><img class="dl-logo" src="drom_logo.svg" alt="DROM Lab · Design and Reliability of Off-road Machinery Laboratory"></a>
     <div class="dl-lang"><a href="ko_2_professor.html"><!-- edit -->KO</a><a class="on" href="#">EN</a></div>
   </div>
 
@@ -276,12 +284,9 @@
   </div>
 
   <!-- CTA -->
-  <div class="dl-cta">
-    <div><h3>Contact · Inquiries</h3><p>Rm 704, Bldg 4, College of Agriculture &amp; Life Sciences, KNU · Tel 053-950-5793 · Fax 053-950-6780</p></div>
-    <div class="dl-cbtns">
-      <a class="dl-btn" href="mailto:sbs80@knu.ac.kr">sbs80@knu.ac.kr</a>
-      <a class="dl-btn ghost" href="https://scholar.google.com/citations?hl=en&amp;user=UO2s2TwAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
-    </div>
+  <div class="dl-contact">
+    <div class="ln"><div><h3>Graduate Admissions · Research Collaboration</h3><p>Rm 704, Bldg 4, College of Agriculture &amp; Life Sciences, KNU · Tel 053-950-5793 · Fax 053-950-6780</p></div><a href="mailto:sbs80@knu.ac.kr">sbs80@knu.ac.kr</a></div>
+    <div class="ln"><div><h3>Business Inquiries</h3><p>EVER Co., Ltd.</p></div><a href="mailto:sbs80@co-ever.com">sbs80@co-ever.com</a></div>
   </div>
 </section>
 <!-- Edit guide: replace .dl-photo content with <img> · fill degree/institution & email · colors via variables at top of .dl-root -->
